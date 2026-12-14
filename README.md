@@ -37,7 +37,7 @@ pstack already gives Claude a disciplined workflow: reproduce, plan, delegate, v
 ```text
 /plugin marketplace add michael-denyer/pstack-claude
 /plugin install pstack@pstack-claude
-/plugin marketplace add igolabs/pstack-for-shopify
+/plugin marketplace add igolabs/pstack-for-Shopify
 /plugin install pstack-shopify@pstack-shopify
 ```
 
