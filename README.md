@@ -177,7 +177,7 @@ The playbooks anchor on pstack's exact step wording. After a pstack update, re-r
 To test changes to this repo against a pstack checkout:
 
 ```bash
-PSTACK=../pstack-claude tests/check.sh
+PSTACK=../pstack-claude bash tests/check.sh
 ```
 
 ## Repository layout

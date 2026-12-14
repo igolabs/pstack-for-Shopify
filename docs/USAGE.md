@@ -168,7 +168,7 @@ The playbooks keep the agent away from live stores and merchants' data:
 
 **Updating pstack-shopify.** Edit the files in your plugin folder, bump the version in both `.claude-plugin` JSON files, and run `/plugin` to refresh the marketplace. Then re-run `/setup-pstack-shopify` in each repo; the playbooks are copied in, not linked.
 
-**Testing your edits.** From the plugin folder, in Terminal on macOS or Linux, or Git Bash on Windows: `PSTACK=<path to a pstack-claude clone> tests/check.sh`. Every line should say `pass`.
+**Testing your edits.** From the plugin folder, in Terminal on macOS or Linux, or Git Bash on Windows: `PSTACK=<path to a pstack-claude clone> bash tests/check.sh`. Every line should say `pass`.
 
 ## Troubleshooting
 

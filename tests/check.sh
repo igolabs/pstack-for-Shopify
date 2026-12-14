@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Checks this plugin against an installed pstack.
-# Usage: PSTACK=<path to pstack-claude checkout> tests/check.sh
+# Usage: PSTACK=<path to pstack-claude checkout> bash tests/check.sh
 set -euo pipefail
 
 root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
