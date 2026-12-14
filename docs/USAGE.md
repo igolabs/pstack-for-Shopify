@@ -12,7 +12,7 @@ Three plugins work together, each with one job:
 | --- | --- | --- |
 | pstack | The workflow: picks a playbook (bug fix, feature, refactor, performance), plans, hands coding to sub-agents, verifies, opens PRs | Lauren Tan, ported by Michael Denyer |
 | Shopify AI Toolkit | Shopify knowledge: live shopify.dev search, API schemas, Liquid, GraphQL and extension validators | Shopify |
-| pstack-shopify | The glue: playbooks that say when to use the toolkit and which Shopify checks must pass | You (this repo) |
+| pstack-shopify | The glue: playbooks that say when to use the toolkit and which Shopify checks must pass | Sean Porter / igolabs (this repo) |
 
 The playbooks don't copy Shopify's rules. They point to the toolkit, so Shopify keeps that knowledge current. pstack also keeps updating separately from this layer.
 
