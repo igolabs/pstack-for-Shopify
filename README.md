@@ -35,24 +35,25 @@ The playbooks don't copy Shopify's rules. They point to the toolkit, so Shopify 
 
 ## Install
 
-1. Install pstack and the Shopify AI Toolkit in Claude Code:
+Full instructions for Windows, macOS and Linux, plus day-to-day usage, are in **[docs/USAGE.md](docs/USAGE.md)**.
 
-   ```
-   /plugin marketplace add michael-denyer/pstack-claude
-   /plugin install pstack@pstack-claude
-   claude plugin install shopify-ai-toolkit@claude-plugins-official
-   ```
+Quick version, in Claude Code:
 
-2. Push this repo to your own GitHub account, then add it as a marketplace:
+```
+/plugin marketplace add michael-denyer/pstack-claude
+/plugin install pstack@pstack-claude
+/plugin marketplace add YOUR_GITHUB_USER/pstack-shopify
+/plugin install pstack-shopify@pstack-shopify
+```
 
-   ```
-   /plugin marketplace add YOUR_GITHUB_USER/pstack-shopify
-   /plugin install pstack-shopify@pstack-shopify
-   ```
+And in a terminal:
 
-3. In each theme or app repo, run `/setup-pstack-shopify`, then commit `.agents/playbooks/` and `.claude/skills/verify/` so your team gets them too.
+```
+claude plugin install shopify-ai-toolkit@claude-plugins-official
+npm install -g @shopify/cli@latest
+```
 
-Without the plugin, you can still copy the playbooks into a repo with `plugins/pstack-shopify/scripts/install-playbooks.sh auto <repo>`.
+Restart Claude Code. Then, in each theme or app repo, run `/setup-pstack-shopify` and commit `.agents/playbooks/` and `.claude/skills/verify/` so your team gets them too.
 
 ## Privacy
 
