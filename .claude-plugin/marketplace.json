@@ -1,7 +1,8 @@
 {
   "name": "pstack-shopify",
   "owner": {
-    "name": "pstack-shopify contributors"
+    "name": "Sean Porter",
+    "url": "https://github.com/igolabs"
   },
   "description": "Shopify theme and app playbooks for pstack, using the Shopify AI Toolkit for Shopify knowledge and validation.",
   "plugins": [

@@ -35,7 +35,7 @@ Install once per computer. You need Claude Code 2.1.292 or later, Node 20 or lat
 4. **pstack-shopify.** In Claude Code, install straight from GitHub:
 
    ```text
-   /plugin marketplace add YOUR_GITHUB_USER/pstack-shopify
+   /plugin marketplace add igolabs/pstack-for-shopify
    /plugin install pstack-shopify@pstack-shopify
    ```
 5. **Restart Claude Code** so the new skills load.
@@ -52,7 +52,7 @@ If you want to install from a downloaded copy instead of GitHub, point step 4 at
 
 Use the full path; on Windows, use forward slashes. On macOS, dragging the folder into Terminal pastes its path. Keep the folder somewhere permanent, not in Downloads, because Claude Code keeps reading from it.
 
-Or clone it with Git on any system: `git clone https://github.com/YOUR_GITHUB_USER/pstack-shopify.git`.
+Or clone it with Git on any system: `git clone https://github.com/igolabs/pstack-for-shopify.git`.
 
 ## Set up each theme or app repo
 

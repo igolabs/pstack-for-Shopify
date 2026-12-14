@@ -4,5 +4,19 @@
   "version": "0.1.0",
   "description": "Shopify theme and app playbooks for pstack. pstack owns the workflow, the Shopify AI Toolkit owns Shopify knowledge and validation, and this plugin connects them.",
   "license": "MIT",
-  "keywords": ["pstack", "shopify", "liquid", "theme", "shopify-app", "shopify-functions", "playbooks"]
+  "keywords": [
+    "pstack",
+    "shopify",
+    "liquid",
+    "theme",
+    "shopify-app",
+    "shopify-functions",
+    "playbooks"
+  ],
+  "author": {
+    "name": "Sean Porter",
+    "url": "https://github.com/igolabs"
+  },
+  "homepage": "https://github.com/igolabs/pstack-for-shopify",
+  "repository": "https://github.com/igolabs/pstack-for-shopify"
 }
