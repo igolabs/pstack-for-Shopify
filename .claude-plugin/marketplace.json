@@ -1,0 +1,15 @@
+{
+  "name": "pstack-shopify",
+  "owner": {
+    "name": "pstack-shopify contributors"
+  },
+  "description": "Shopify theme and app playbooks for pstack, using the Shopify AI Toolkit for Shopify knowledge and validation.",
+  "plugins": [
+    {
+      "name": "pstack-shopify",
+      "source": "./plugins/pstack-shopify",
+      "description": "Shopify theme and app playbooks, a verify-skill generator and a Shopify review lens for pstack.",
+      "version": "0.1.0"
+    }
+  ]
+}

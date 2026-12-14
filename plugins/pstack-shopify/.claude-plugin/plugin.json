@@ -1,0 +1,8 @@
+{
+  "name": "pstack-shopify",
+  "displayName": "pstack for Shopify",
+  "version": "0.1.0",
+  "description": "Shopify theme and app playbooks for pstack. pstack owns the workflow, the Shopify AI Toolkit owns Shopify knowledge and validation, and this plugin connects them.",
+  "license": "MIT",
+  "keywords": ["pstack", "shopify", "liquid", "theme", "shopify-app", "shopify-functions", "playbooks"]
+}
